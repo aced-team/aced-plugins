@@ -8,7 +8,7 @@
       "name": "aced",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/exponent-team/aced-plugins.git",
+        "url": "https://github.com/aced-team/aced-plugins.git",
         "path": "plugin",
         "ref": "main"
       },

@@ -11,9 +11,9 @@ and what you're adding, and ask them to confirm.
 
 The plugin installs both parts and keeps them up to date.
 
-- **Claude Code:** `/plugin marketplace add exponent-team/aced-plugins`, then `/plugin install aced@aced-plugins`
-- **Codex:** `codex plugin marketplace add exponent-team/aced-plugins`, then install Aced from the plugin directory
-- **claude.ai, Claude Desktop, Cowork:** the user adds `exponent-team/aced-plugins` under Customize › Plugins › Add marketplace
+- **Claude Code:** `/plugin marketplace add aced-team/aced-plugins`, then `/plugin install aced@aced-plugins`
+- **Codex:** `codex plugin marketplace add aced-team/aced-plugins`, then install Aced from the plugin directory
+- **claude.ai, Claude Desktop, Cowork:** the user adds `aced-team/aced-plugins` under Customize › Plugins › Add marketplace
 
 Stop here if one of these worked.
 
@@ -36,7 +36,7 @@ Merge into the existing file; don't overwrite other servers.
 
 Download the skill from:
 
-`https://raw.githubusercontent.com/exponent-team/aced-plugins/main/plugin/skills/prep/SKILL.md`
+`https://raw.githubusercontent.com/aced-team/aced-plugins/main/plugin/skills/prep/SKILL.md`
 
 Save it unchanged as `prep/SKILL.md` wherever your app keeps skills. If your app has no
 skills, save it in its rules or instructions folder and follow it when the user wants to

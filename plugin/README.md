@@ -16,17 +16,17 @@ its source on Aced, so you know you're practicing with real questions.
 **Claude Code:**
 
 ```
-/plugin marketplace add exponent-team/aced-plugins
+/plugin marketplace add aced-team/aced-plugins
 /plugin install aced@aced-plugins
 ```
 
 **claude.ai or Cowork:** go to **Customize > Plugins > Add > Add marketplace** and enter
-`exponent-team/aced-plugins`.
+`aced-team/aced-plugins`.
 
 **Codex:**
 
 ```
-codex plugin marketplace add exponent-team/aced-plugins
+codex plugin marketplace add aced-team/aced-plugins
 ```
 
 Then install **Aced** from the plugin directory in the ChatGPT desktop app or Codex.

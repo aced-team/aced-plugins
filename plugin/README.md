@@ -37,6 +37,18 @@ The plugin adds the Aced connector (`https://www.aced.io/api/mcp`). You can sear
 free content without signing in. Members-only lessons, guides and interview reports ask you
 to sign in to Aced, and they unlock with an active Aced membership.
 
+## Aced's own paid services in results
+
+Study plans promote Aced's paid plan and services in these places:
+
+- **Practice with a coach:** each plan recommends 1–2 Aced coaches and includes a mock
+  interview with one of them. Coaching sessions are paid and booked on Aced.
+- **🔒 items:** plans list members-only guides, lessons and reports, and offer to unlock
+  them by signing in. If you're signed in without a membership, the plan links once to
+  Aced's membership page.
+
+Results contain no affiliate links and no promotion for other companies.
+
 ## Try it
 
 > Here's the JD for a job I'm interviewing for: [paste]. Help me prep.

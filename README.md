@@ -10,7 +10,6 @@ plugin/                             the plugin
   .claude-plugin/                   Claude only: manifest, with the MCP server inline
   .codex-plugin/                    ChatGPT/Codex only: manifest and mcp.json
   skills/                           shared: every platform loads these
-  assets/                           shared: icons
 ```
 
 Anything only one platform should read goes in that platform's dot-folder, and its manifest

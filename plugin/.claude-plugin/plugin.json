@@ -10,7 +10,6 @@
   "homepage": "https://www.aced.io",
   "license": "MIT",
   "privacyPolicyUrl": "https://www.aced.io/privacy",
-  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/aced-team/aced-plugins",
   "keywords": [
     "interview prep",

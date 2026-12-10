@@ -7,15 +7,12 @@ things: the Aced connector (an MCP server) and the `prep` skill.
 Only do what these steps describe. Before you change a config file, tell the user which file
 and what you're adding, and ask them to confirm.
 
-## If your app supports plugins, use the plugin instead
+## If your app has a plugin directory, use the plugin instead
 
-The plugin installs both parts and keeps them up to date.
-
-- **Claude Code:** `/plugin marketplace add aced-team/aced-plugins`, then `/plugin install aced@aced-plugins`
-- **Codex:** `codex plugin marketplace add aced-team/aced-plugins`, then install Aced from the plugin directory
-- **claude.ai, Claude Desktop, Cowork:** the user adds `aced-team/aced-plugins` under Customize › Plugins › Add marketplace
-
-Stop here if one of these worked.
+Claude and ChatGPT list Aced in their plugin directories. The plugin installs both parts and
+keeps them up to date. If the user is in Claude (claude.ai, Claude Desktop, Cowork or Claude
+Code), ChatGPT or Codex, tell them to install **Aced** from the app's plugin directory, and stop
+here.
 
 ## 1. Add the Aced connector
 

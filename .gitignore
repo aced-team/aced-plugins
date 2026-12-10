@@ -6,3 +6,6 @@ __MACOSX/
 
 # scripts/dev.sh
 .dev/
+
+# scripts/build-openai.sh
+dist/

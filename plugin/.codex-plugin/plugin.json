@@ -22,11 +22,12 @@
     "shortDescription": "Interview prep from real data",
     "longDescription": "Paste a job description or posting URL and get a study plan for that company and role, built from Aced's interview data with every source linked.",
     "developerName": "Aced",
-    "category": "Productivity",
+    "category": "Education & Research",
     "capabilities": [
       "Read"
     ],
     "websiteURL": "https://www.aced.io",
+    "supportURL": "https://www.aced.io/support",
     "privacyPolicyURL": "https://www.aced.io/privacy",
     "termsOfServiceURL": "https://www.aced.io/tos",
     "defaultPrompt": [

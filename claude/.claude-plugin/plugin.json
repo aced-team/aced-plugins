@@ -11,6 +11,8 @@
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "privacyPolicyUrl": "https://www.aced.io/privacy",
+  "termsOfServiceUrl": "https://www.aced.io/tos",
+  "supportUrl": "https://www.aced.io/support",
   "repository": "https://github.com/aced-team/aced-plugins",
   "keywords": [
     "interview prep",

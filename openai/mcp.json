@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "aced": {
+      "type": "http",
+      "url": "https://www.aced.io/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://www.aced.io/api/oauth/authorize",
+            "tokenUrl": "https://www.aced.io/api/oauth/token",
+            "registrationUrl": "https://www.aced.io/api/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

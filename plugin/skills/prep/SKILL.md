@@ -1,8 +1,8 @@
 ---
 name: prep
-description: Use when the user has a job interview coming up, pastes a job description or job posting URL, or asks how to prepare for a role or an interview at a company. Builds an interview study plan from real Aced data: questions candidates reported, verified interview experiences and expert guides, with every claim linked to its source. Plans recommend Aced coaches for mock interviews and point out members-only content.
+description: "Use when the user has a job interview coming up, pastes a job description or job posting URL, or asks how to prepare for a role or an interview at a company. Builds an interview study plan from real Aced data: questions candidates reported, verified interview experiences and expert guides, with every claim linked to its source. Plans recommend Aced coaches for mock interviews and point out members-only content."
 metadata:
-  short-description: Use when the user has a job interview coming up, shares a job description or job posting link, or asks how to prepare for a role. Builds a study plan from Aced's real interview questions, candidate reports and guides.
+  short-description: "Use when the user has a job interview coming up, shares a job description or job posting link, or asks how to prepare for a role. Builds a study plan from Aced's real interview questions, candidate reports and guides."
 ---
 
 # Prep from a job description

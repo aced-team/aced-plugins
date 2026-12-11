@@ -34,8 +34,8 @@
       "Here's the JD for a job I'm interviewing for: [paste]. Help me prep."
     ],
     "brandColor": "#6E2BF0",
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "composerIcon": "./.claude-plugin/icon.png",
+    "logo": "./.claude-plugin/icon.png"
   },
   "extensions": {
     "com.openai": {

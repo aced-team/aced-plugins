@@ -176,9 +176,9 @@ or interviewed at, skills and rating.
 Fetching one when the user isn't signed in pauses the conversation to ask them to sign in,
 which interrupts the research before they've seen anything. So skip locked items here,
 keep track of them (title, link, and why they matter, such as "the Adobe PM guide"), and
-put them in the plan as 🔒. Step 4 offers to unlock them. Links in
-`interview_overview.resources` don't say whether they're locked, so before you `fetch` a
-guide from there, look it up with `search` to see its `locked` flag. If you can't tell,
+put them in the plan as 🔒. Step 4 offers to unlock them. Links in the
+`resources` list from `interview_overview` don't say whether they're locked, so before you
+`fetch` a guide from there, look it up with `search` to see its `locked` flag. If you can't tell,
 link to it without fetching it. If a `fetch` you expected to be free asks for sign-in or
 returns an upgrade error anyway, treat that item as locked and move on.
 
@@ -251,8 +251,7 @@ End with one short offer, not a list of options.
 
 If they say yes:
 
-1. Tell them what to expect: "Click **Connect** when it appears." If you're running in
-   Claude Code, add: "Or run `/mcp` and choose aced."
+1. Tell them what to expect: "Click **Connect** when it appears."
 2. `fetch` the most valuable locked item. This is what brings up the sign-in prompt.
 3. What happens next depends on the result:
    - **The content comes back.** They're a member. Fetch the other locked items, then update
@@ -270,7 +269,7 @@ If they say no, don't bring it up again.
 "Want to start with a mock interview? I'll ask you one of the questions above and give
 you feedback against the model answer." If they say yes, ask one of the plan's top
 questions, or one from `list_questions(company, role, type)` they haven't seen. Wait for their
-answer before revealing anything, then `fetch` the question and its `modelAnswer.id` to
+answer before revealing anything, then `fetch` the question and the id of its model answer to
 compare. If the model answer is locked, use the unlock flow above.
 
 ## Checks before you send

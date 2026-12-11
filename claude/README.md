@@ -13,23 +13,10 @@ its source on Aced, so you know you're practicing with real questions.
 
 ## Install
 
-**Claude Code:**
+**Claude:** find **Aced** in the plugin directory in claude.ai, Claude Desktop, Cowork or
+Claude Code, and install it.
 
-```
-/plugin marketplace add aced-team/aced-plugins
-/plugin install aced@aced-plugins
-```
-
-**claude.ai or Cowork:** go to **Customize > Plugins > Add > Add marketplace** and enter
-`aced-team/aced-plugins`.
-
-**Codex:**
-
-```
-codex plugin marketplace add aced-team/aced-plugins
-```
-
-Then install **Aced** from the plugin directory in the ChatGPT desktop app or Codex.
+**ChatGPT and Codex:** find **Aced** in the plugin directory in ChatGPT or Codex, and install it.
 
 ## Connecting
 

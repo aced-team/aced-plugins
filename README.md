@@ -17,13 +17,16 @@ scripts/dev.sh                      runs Claude Code with claude/ against a loca
 
 ## Keeping the two folders in sync
 
-Nothing is shared or generated: `skills/` and the icon exist in both folders, and we keep them
-identical by hand. When you change one, make the same change in the other, in the same
-pull request. To check:
+Nothing is shared or generated: `skills/` and the icon exist in both folders, and we keep them in
+step by hand. When you change one, make the same change in the other, in the same pull request.
+
+The icon is identical in both. The `prep` skill differs in one way: Claude's directory refuses
+link syntax and the word "URL" in a skill, so the `claude/` copy describes links in words where
+the `openai/` copy shows them, such as `[Title](url)`. To check, expect only those lines:
 
 ```
-diff -r claude/skills openai/skills \
-  && cmp claude/.claude-plugin/icon.png openai/assets/icon.png && echo in sync
+cmp claude/.claude-plugin/icon.png openai/assets/icon.png && echo icon in sync
+diff -r claude/skills openai/skills
 ```
 
 The plugin's name, description and MCP URL are in both manifests, so a change to one of those goes

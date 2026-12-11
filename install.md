@@ -36,7 +36,7 @@ Merge into the existing file; don't overwrite other servers.
 
 Download the skill from:
 
-`https://raw.githubusercontent.com/aced-team/aced-plugins/main/plugin/skills/prep/SKILL.md`
+`https://raw.githubusercontent.com/aced-team/aced-plugins/main/claude/skills/prep/SKILL.md`
 
 Save it unchanged as `prep/SKILL.md` wherever your app keeps skills. If your app has no
 skills, save it in its rules or instructions folder and follow it when the user wants to

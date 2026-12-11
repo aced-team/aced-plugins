@@ -9,7 +9,7 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/aced-team/aced-plugins.git",
-        "path": "plugin",
+        "path": "openai",
         "ref": "main"
       },
       "policy": {

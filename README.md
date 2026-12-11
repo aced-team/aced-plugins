@@ -1,42 +1,54 @@
 # Aced plugins
 
-Aced's interview-prep plugin for Claude, ChatGPT and Codex. One plugin folder serves every
-platform, and both marketplaces install it straight from `main`, so merging publishes.
+Aced's interview-prep plugin for Claude, ChatGPT and Codex. Each platform has its own
+self-contained folder:
 
 ```
-.claude-plugin/marketplace.json     Claude marketplace
-.agents/plugins/marketplace.json    ChatGPT/Codex marketplace
-plugin/                             the plugin
-  .claude-plugin/                   Claude only: manifest, with the MCP server inline, and the
-                                    icon both manifests name (Claude's directory wants it here)
-  .codex-plugin/                    ChatGPT/Codex only: manifest and mcp.json
-  skills/                           shared: every platform loads these
-openai/mcp.json                     MCP sign-in settings for OpenAI's plugin directory
+claude/                             the plugin for Claude; Claude's plugin directory reads this folder
+  .claude-plugin/                   manifest, with the MCP server inline, and the icon
+  skills/                           the skills
+  README.md                         what the plugin does and what data it sends
+openai/                             the plugin for ChatGPT and Codex; zipped for OpenAI's directory
+  .codex-plugin/                    manifest (with OpenAI's review test cases) and mcp.json
+  assets/icon.png                   the icon
+  skills/                           the skills
+  README.md
+.claude-plugin/marketplace.json     Claude marketplace, installs claude/ from `main`
+.agents/plugins/marketplace.json    ChatGPT/Codex marketplace, installs openai/ from `main`
+scripts/dev.sh                      runs Claude Code with claude/ against a local Aced server
 ```
 
-Anything only one platform should read goes in that platform's dot-folder, and its manifest
-points to it. Don't add files with names a platform loads automatically, such as `.mcp.json`,
-`hooks/hooks.json`, `agents/` or `commands/`, at the top of `plugin/`: every platform that knows
-the name would load them.
+## Keeping the two folders in sync
 
-Each platform reads only its own manifest, so a change to the plugin's name, description or MCP
-URL goes in both. Skills are shared: they shouldn't name a specific assistant, and when a step
-differs by platform they say so inline, for example "If you're running in Claude Code, …".
+Nothing is shared or generated: `skills/`, `README.md` and the icon exist in both folders, and we
+keep them identical by hand. When you change one, make the same change in the other, in the same
+pull request. To check:
+
+```
+diff -r claude/skills openai/skills && diff claude/README.md openai/README.md \
+  && cmp claude/.claude-plugin/icon.png openai/assets/icon.png && echo in sync
+```
+
+The plugin's name, description and MCP URL are in both manifests, so a change to one of those goes
+in both too. Skills shouldn't name a specific assistant; when a step differs by platform they say
+so inline, for example "If you're running in Claude Code, …".
+
+Keep each folder to its own platform's files. Claude's directory scans everything in `claude/` and
+refuses, from unverified organizations, scripts and files such as an MCP server list with sign-in
+settings. That is why OpenAI's `mcp.json` lives only in `openai/`.
+
+## Claude's plugin directory
+
+The submission tracks `main` with the plugin path `claude`, so merging publishes a new version for
+review.
 
 ## OpenAI's plugin directory
 
-The listing at platform.openai.com/plugins is updated by uploading a ZIP, not from `main`. The ZIP
-is `plugin/` without Claude's manifest, with `openai/mcp.json` in place of the plain one. Build it
-from the repo root and upload `dist/aced-openai.zip`:
+The listing at platform.openai.com/plugins is updated by uploading a ZIP of `openai/`, not from
+`main`. Bump `version` in `openai/.codex-plugin/plugin.json`, then build from the repo root and
+upload `dist/aced-openai.zip`:
 
 ```
-rm -rf dist && mkdir dist && cp -R plugin dist/openai
-rm dist/openai/.claude-plugin/plugin.json
-cp openai/mcp.json dist/openai/.codex-plugin/mcp.json
-(cd dist/openai && zip -qr -X ../aced-openai.zip . -x '*.DS_Store')
+mkdir -p dist && rm -f dist/aced-openai.zip
+(cd openai && zip -qr -X ../dist/aced-openai.zip . -x '*.DS_Store')
 ```
-
-`openai/mcp.json` carries the OAuth settings OpenAI asks for. It stays outside `plugin/` because
-Claude's directory refuses an MCP server list with sign-in settings from unverified organizations.
-The review test cases and release notes live in `plugin/.codex-plugin/plugin.json`. Bump `version`
-there before uploading an update.

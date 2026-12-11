@@ -1,7 +1,7 @@
 # Aced plugins
 
-Aced's interview-prep plugin for Claude, ChatGPT and Codex. Each platform has its own
-self-contained folder:
+Aced's interview-prep plugin for Claude, ChatGPT and Codex. People install it from Claude's and
+OpenAI's plugin directories, not from this repo. Each platform has its own self-contained folder:
 
 ```
 claude/                             the plugin for Claude; Claude's plugin directory reads this folder
@@ -12,20 +12,17 @@ openai/                             the plugin for ChatGPT and Codex; zipped for
   .codex-plugin/                    manifest (with OpenAI's review test cases) and mcp.json
   assets/icon.png                   the icon
   skills/                           the skills
-  README.md
-.claude-plugin/marketplace.json     Claude marketplace, installs claude/ from `main`
-.agents/plugins/marketplace.json    ChatGPT/Codex marketplace, installs openai/ from `main`
 scripts/dev.sh                      runs Claude Code with claude/ against a local Aced server
 ```
 
 ## Keeping the two folders in sync
 
-Nothing is shared or generated: `skills/`, `README.md` and the icon exist in both folders, and we
-keep them identical by hand. When you change one, make the same change in the other, in the same
+Nothing is shared or generated: `skills/` and the icon exist in both folders, and we keep them
+identical by hand. When you change one, make the same change in the other, in the same
 pull request. To check:
 
 ```
-diff -r claude/skills openai/skills && diff claude/README.md openai/README.md \
+diff -r claude/skills openai/skills \
   && cmp claude/.claude-plugin/icon.png openai/assets/icon.png && echo in sync
 ```
 

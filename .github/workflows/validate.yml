@@ -1,6 +1,6 @@
 name: Validate
 
-# Validate the plugin and the Claude marketplace on every pull request.
+# Validate the Claude plugin on every pull request.
 
 on:
   pull_request:
@@ -19,4 +19,3 @@ jobs:
           node-version: 22
       - run: npm install -g @anthropic-ai/claude-code
       - run: claude plugin validate claude
-      - run: claude plugin validate .

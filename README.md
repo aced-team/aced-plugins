@@ -10,8 +10,7 @@ plugin/                             the plugin
   .claude-plugin/                   Claude only: manifest, with the MCP server inline
   .codex-plugin/                    ChatGPT/Codex only: manifest and mcp.json
   skills/                           shared: every platform loads these
-assets/icon.png                     listing icon for OpenAI's plugin directory
-scripts/build-openai.sh             builds the ZIP to upload to OpenAI's plugin directory
+  assets/icon.png                   shared: the listing icon, named by both manifests
 ```
 
 Anything only one platform should read goes in that platform's dot-folder, and its manifest
@@ -25,7 +24,13 @@ differs by platform they say so inline, for example "If you're running in Claude
 
 ## OpenAI's plugin directory
 
-The listing at platform.openai.com/plugins is updated by uploading a ZIP, not from `main`. Run
-`scripts/build-openai.sh` and upload `dist/aced-openai.zip`. The ZIP is `plugin/` plus the icon;
-the review test cases, release notes and MCP sign-in settings OpenAI asks for live in
+The listing at platform.openai.com/plugins is updated by uploading a ZIP, not from `main`. The ZIP
+is `plugin/` without Claude's folder. Build it from the repo root and upload `dist/aced-openai.zip`:
+
+```
+mkdir -p dist && rm -f dist/aced-openai.zip
+(cd plugin && zip -qr -X ../dist/aced-openai.zip . -x '.claude-plugin/*' -x '*.DS_Store')
+```
+
+The review test cases, release notes and MCP sign-in settings OpenAI asks for live in
 `plugin/.codex-plugin/`. Bump `version` there before uploading an update.

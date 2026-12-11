@@ -8,6 +8,7 @@
     "url": "https://www.aced.io"
   },
   "homepage": "https://www.aced.io",
+  "icon": "./assets/icon.png",
   "license": "MIT",
   "privacyPolicyUrl": "https://www.aced.io/privacy",
   "repository": "https://github.com/aced-team/aced-plugins",
